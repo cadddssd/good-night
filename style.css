@@ -1034,68 +1034,51 @@ body[data-theme="dawn"] .shooting-star {
 }
 
 
-/* Aurora-first home atmosphere */
+
+/* Soft bedtime emoji atmosphere */
 body {
   background:
-    radial-gradient(ellipse at 50% 115%, #163b56 0, transparent 55%),
-    linear-gradient(160deg, #060b1b 0%, #101631 46%, #080e21 100%);
+    radial-gradient(ellipse at 50% 105%, #51466f 0, transparent 48%),
+    linear-gradient(160deg, #090e22 0%, #171a35 55%, #24213e 100%);
 }
 .sky { isolation: isolate; }
-.aurora-layer {
-  position: absolute;
-  inset: -20% -15% 20%;
-  width: 130%;
-  height: 100%;
-  opacity: .56;
-  filter: blur(42px);
-  mix-blend-mode: screen;
-  transform-origin: center;
+.bedtime-emoji {
+  position: fixed;
+  z-index: 0;
   pointer-events: none;
+  user-select: none;
+  opacity: .14;
+  filter: drop-shadow(0 0 16px #d7d0ff30);
+  animation: emoji-drift 16s ease-in-out infinite;
+  font-size: clamp(2rem, 5vw, 4.2rem);
 }
-.aurora-one {
-  background: linear-gradient(115deg, transparent 15%, #25e5a333 30%, #36f5b566 43%, #00b7ff55 57%, transparent 72%);
-  clip-path: polygon(0 22%, 10% 35%, 22% 14%, 34% 46%, 47% 8%, 59% 36%, 70% 15%, 82% 40%, 100% 12%, 100% 80%, 82% 65%, 70% 86%, 57% 62%, 44% 88%, 30% 60%, 15% 82%, 0 66%);
-  animation: aurora-wave-one 17s ease-in-out infinite alternate;
+.emoji-moon { top: 8%; left: 9%; opacity: .22; font-size: clamp(3rem, 8vw, 6rem); }
+.emoji-cloud { top: 19%; right: 8%; animation-delay: -5s; }
+.emoji-star { bottom: 15%; left: 12%; animation-delay: -9s; }
+.emoji-sleep { bottom: 13%; right: 12%; animation-delay: -3s; }
+.emoji-sparkles { top: 50%; right: 4%; opacity: .11; animation-delay: -7s; }
+.moon {
+  background: #fff0c9;
+  box-shadow: 0 0 28px #ffe8ae77, 0 0 75px #d9c8ff22;
 }
-.aurora-two {
-  inset: -10% -25% 30%;
-  background: linear-gradient(100deg, transparent 20%, #40ffbd33 32%, #8b5cff66 48%, #4df9c966 62%, transparent 78%);
-  clip-path: polygon(0 35%, 15% 12%, 29% 42%, 44% 10%, 59% 48%, 75% 18%, 90% 36%, 100% 10%, 100% 82%, 85% 70%, 72% 92%, 58% 66%, 43% 94%, 28% 62%, 14% 86%, 0 65%);
-  animation: aurora-wave-two 22s ease-in-out infinite alternate;
-}
-.aurora-three {
-  inset: 0 -30% 45%;
-  background: linear-gradient(95deg, transparent 25%, #00d9ff22 42%, #73ffb544 55%, #d06aff33 68%, transparent 82%);
-  clip-path: polygon(0 25%, 20% 8%, 36% 42%, 51% 12%, 65% 38%, 83% 8%, 100% 30%, 100% 75%, 83% 58%, 65% 86%, 50% 60%, 35% 85%, 20% 58%, 0 75%);
-  animation: aurora-wave-three 14s ease-in-out infinite alternate;
-}
-.moon { background: #e8f8ff; box-shadow: 0 0 30px #c8f5ff88, 0 0 100px #a2ffe933; }
-.moon::after { background: #091326; }
+.moon::after { background: #10152d; }
 .card {
-  border-color: #b7ffe52b;
-  background: #07132666;
-  box-shadow: 0 25px 90px #03081788, inset 0 1px #ffffff1c, 0 0 45px #27f0b611;
+  border-color: #ffffff2b;
+  background: #ffffff0e;
+  box-shadow: 0 24px 80px #05071370, inset 0 1px #ffffff20;
 }
-.eyebrow { color: #b9fbe8; }
-h1 { text-shadow: 0 0 25px #91ffdc55, 0 0 50px #6aaeff22; }
-.subtitle { color: #e2fff5; }
-.message { color: #f1fff9; text-shadow: 0 0 16px #4bffbd22; }
-.signature { color: #b9fbe8; }
-.soft-button, .music-button { border-color: #a8ffe744; background: #6affc015; }
-.soft-button:hover, .music-button:hover { background: #6affc02b; box-shadow: 0 8px 24px #00e6b322; }
-.music-button.playing { background: #6affc033; box-shadow: 0 0 22px #56ffd044; }
-@keyframes aurora-wave-one {
-  0% { transform: translate3d(-4%, 3%, 0) rotate(-5deg) scale(1); opacity: .35; }
-  100% { transform: translate3d(5%, -5%, 0) rotate(4deg) scale(1.08); opacity: .8; }
-}
-@keyframes aurora-wave-two {
-  0% { transform: translate3d(6%, -4%, 0) rotate(3deg) scale(.95); opacity: .3; }
-  100% { transform: translate3d(-6%, 6%, 0) rotate(-5deg) scale(1.12); opacity: .72; }
-}
-@keyframes aurora-wave-three {
-  0% { transform: translate3d(-2%, 5%, 0) rotate(2deg); opacity: .25; }
-  100% { transform: translate3d(4%, -6%, 0) rotate(-4deg); opacity: .6; }
+.eyebrow { color: #e3d4ff; }
+h1 { text-shadow: 0 0 25px #e4c8ff44; }
+.subtitle { color: #f5eaff; }
+.message { color: #fff7e8; }
+.signature { color: #e4d6ff; }
+.soft-button, .music-button { border-color: #ffffff44; background: #ffffff13; }
+.soft-button:hover, .music-button:hover { background: #ffffff27; box-shadow: 0 8px 24px #08081733; }
+.music-button.playing { background: #cbb3ff2b; box-shadow: 0 0 22px #d9c2ff30; }
+@keyframes emoji-drift {
+  0%,100% { transform: translateY(0) rotate(-4deg) scale(1); }
+  50% { transform: translateY(-18px) rotate(5deg) scale(1.06); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .aurora-layer { animation: none !important; }
+  .bedtime-emoji { animation: none !important; }
 }
