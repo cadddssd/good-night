@@ -1169,3 +1169,43 @@ body::after {
 @media (prefers-reduced-motion: reduce) {
   body::before { animation: none !important; }
 }
+
+
+/* Christmas refinement: quieter composition, fewer decorative layers */
+body {
+  background:
+    radial-gradient(ellipse at 50% 100%, rgba(47,75,64,.28), transparent 48%),
+    linear-gradient(160deg, #0b1729 0%, #142338 58%, #1b2c35 100%);
+}
+body::before, body::after { content: none !important; display: none !important; }
+.bedtime-emoji:not(.emoji-moon) { display: none !important; }
+.bedtime-emoji.emoji-moon {
+  opacity: .13;
+  filter: none;
+  animation: none;
+}
+.moon {
+  box-shadow: 0 0 22px rgba(255,232,174,.38);
+}
+.card {
+  border-color: rgba(231,207,164,.22);
+  background: rgba(24,39,56,.88);
+  box-shadow: 0 18px 55px rgba(2,8,18,.32);
+  backdrop-filter: blur(12px);
+}
+h1 { text-shadow: none; }
+.soft-button, .music-button {
+  border-color: rgba(225,198,145,.36);
+  background: rgba(69,86,69,.42);
+  box-shadow: none;
+}
+.soft-button:hover, .music-button:hover {
+  background: rgba(91,111,83,.62);
+  box-shadow: none;
+}
+.night-feature-links a {
+  border-color: rgba(225,198,145,.28);
+  background: rgba(35,57,53,.82);
+  box-shadow: 0 7px 20px rgba(2,8,18,.18);
+}
+.night-feature-links a:hover { box-shadow: 0 9px 24px rgba(2,8,18,.25); }
