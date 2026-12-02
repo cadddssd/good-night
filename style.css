@@ -1082,3 +1082,90 @@ h1 { text-shadow: 0 0 25px #e4c8ff44; }
 @media (prefers-reduced-motion: reduce) {
   .bedtime-emoji { animation: none !important; }
 }
+
+ 
+/* Cozy Kawaii Christmas Night — visual theme only; original copy and controls stay intact */
+body {
+  color: #fff8ed;
+  background:
+    radial-gradient(ellipse at 50% 105%, #365347 0, transparent 48%),
+    radial-gradient(ellipse at 12% 12%, #6e394855 0, transparent 34%),
+    linear-gradient(155deg, #091528 0%, #14283a 52%, #243b3c 100%);
+}
+.sky { z-index: 0; }
+.moon {
+  background: #fff0c8;
+  box-shadow: 0 0 32px #ffe8ad99, 0 0 90px #f4c87930;
+}
+.moon::after { background: #142238; }
+.star { background: #ffe8b1; box-shadow: 0 0 9px #ffdf8b; }
+.card {
+  border-color: #f3d9a65c;
+  background: linear-gradient(145deg, #203348e8, #253b42e8 62%, #3b303be8);
+  box-shadow: 0 25px 85px #03091499, inset 0 1px #fff5df35, 0 0 35px #d59a5830;
+}
+.eyebrow, .signature { color: #f3d49c; }
+h1 { color: #fff0d5; text-shadow: 0 0 24px #e7b86c55; }
+.subtitle { color: #f7e8d2; }
+.message { color: #fff8ed; }
+.date-label, .music-status { color: #d8d9d0; }
+.soft-button, .music-button {
+  border-color: #e9c98a88;
+  color: #fff7e9;
+  background: linear-gradient(135deg, #8b454c99, #49634fbb);
+  box-shadow: inset 0 1px #fff5df33;
+}
+.soft-button:hover, .music-button:hover { background: linear-gradient(135deg, #a8585a, #58785e); }
+.music-button.playing { background: #9b6c3d99; box-shadow: 0 0 22px #e9c17b55; }
+.track-button, .theme-button { border-color: #e8c98a66; color: #fff0d5; }
+.night-feature-links a {
+  border-color: #e7c78b66;
+  background: linear-gradient(145deg, #274238e8, #49343de8);
+  box-shadow: 0 10px 28px #03091455, inset 0 1px #fff5df30;
+}
+.night-feature-links a strong { color: #ffedca; }
+.night-feature-links a small { color: #e6d9c5; }
+body::before {
+  content: "";
+  position: fixed;
+  z-index: 0;
+  inset: -15% 0 0;
+  pointer-events: none;
+  opacity: .48;
+  background-image:
+    radial-gradient(2px 2px at 12% 18%, #fff7e8 45%, transparent 70%),
+    radial-gradient(2px 2px at 72% 32%, #fff0c8 45%, transparent 70%),
+    radial-gradient(1.5px 1.5px at 42% 65%, #fff7e8 45%, transparent 70%),
+    radial-gradient(2px 2px at 88% 76%, #fff0c8 45%, transparent 70%),
+    radial-gradient(1.5px 1.5px at 24% 88%, #fff7e8 45%, transparent 70%);
+  background-size: 230px 240px, 310px 300px, 190px 210px, 270px 260px, 220px 230px;
+  animation: christmas-snow-drift 24s linear infinite;
+}
+body::after {
+  content: "🎄  ✦  🎀  ✦  🎄";
+  position: fixed;
+  z-index: 0;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #f4d69c;
+  font-size: clamp(14px, 2vw, 19px);
+  letter-spacing: .45em;
+  opacity: .55;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.bedtime-emoji { filter: drop-shadow(0 0 15px #f4d49b44); }
+.emoji-moon { opacity: .24; }
+.emoji-cloud { opacity: .18; }
+.emoji-star, .emoji-sparkles { color: #ffe5a5; }
+@keyframes christmas-snow-drift {
+  from { background-position: 0 -20px, 0 0, 0 -40px, 0 0, 0 -10px; }
+  to { background-position: 0 520px, 0 680px, 0 440px, 0 590px, 0 500px; }
+}
+@media (max-width: 600px) {
+  body::after { top: 7px; letter-spacing: .18em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body::before { animation: none !important; }
+}
