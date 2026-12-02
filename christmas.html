@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1830">
+  <title>Christmas Wish Tree 🎄 | Good Night</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Itim&family=Mali:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="christmas.css?v=wish-tree-1">
+</head>
+<body>
+  <div class="night-sky" aria-hidden="true"><div class="moon"></div><div class="stars" id="stars"></div></div>
+  <main class="wish-page">
+    <header class="topbar"><a href="index.html" class="brand"><span>☾</span> Good Night <b>✦</b></a><a class="back-link" href="index.html">กลับหน้าแรก</a></header>
+    <section class="intro">
+      <p class="eyebrow">A LITTLE MAGIC FOR CHRISTMAS</p>
+      <h1>Christmas <span>Wish Tree</span></h1>
+      <p class="lead">ฝากคำอธิษฐานของคุณไว้บนต้นคริสต์มาส<br>ให้ทุกความปรารถนาดีได้เปล่งประกายในค่ำคืนนี้ ✨</p>
+    </section>
+    <section class="tree-scene" aria-label="ต้นคริสต์มาสแห่งคำอธิษฐาน">
+      <div class="tree-glow"></div>
+      <div class="tree" id="wishTree">
+        <div class="tree-star">★</div>
+        <div class="tree-layer layer-one"></div><div class="tree-layer layer-two"></div><div class="tree-layer layer-three"></div>
+        <div class="tree-trunk"></div><div class="tree-lights"></div>
+        <div class="ornaments" id="ornaments"></div>
+      </div>
+      <div class="snow-ground"></div>
+      <p class="tree-hint">แตะดาวหรือลูกบอลบนต้นไม้ เพื่ออ่านคำอธิษฐาน</p>
+    </section>
+    <section class="actions">
+      <button class="wish-button" id="openWish" type="button"><span>ฝากคำอธิษฐาน</span><b>✦</b></button>
+      <p class="privacy-note">♡ ไม่ต้องระบุชื่อ · ทุกคำอธิษฐานแบ่งปันร่วมกันได้</p>
+      <p class="status" id="status" role="status" aria-live="polite">กำลังเตรียมต้นคริสต์มาส...</p>
+      <p class="wish-count" id="wishCount">0 คำอธิษฐาน</p>
+    </section>
+    <footer>May your wishes find their way to the stars ✨</footer>
+  </main>
+
+  <dialog class="wish-dialog" id="wishDialog">
+    <form id="wishForm" class="dialog-card">
+      <button class="close-dialog" id="closeWish" type="button" aria-label="ปิด">×</button>
+      <span class="dialog-sparkle">✧</span>
+      <h2>ฝากคำอธิษฐาน</h2>
+      <p>มีความปรารถนาอะไรที่อยากฝากไว้ในค่ำคืนนี้ไหม?</p>
+      <label for="wishMessage">คำอธิษฐานของคุณ</label>
+      <textarea id="wishMessage" maxlength="240" rows="4" required placeholder="ขอให้วันพรุ่งนี้เป็นวันที่ใจดีกับเรา..."></textarea>
+      <div class="form-bottom"><small id="charCount">0/240</small><button class="send-wish" id="sendWish" type="submit">แขวนคำอธิษฐาน ✨</button></div>
+      <small class="anonymous-note">ส่งแบบไม่ระบุตัวตน ไม่มีการเก็บชื่อผู้เขียน</small>
+      <p class="form-status" id="formStatus" role="status"></p>
+    </form>
+  </dialog>
+
+  <dialog class="message-dialog" id="messageDialog">
+    <div class="message-card"><button class="close-dialog" id="closeMessage" type="button" aria-label="ปิด">×</button><span class="message-star">✦</span><p class="message-label">A WISH FROM THE TREE</p><p id="selectedMessage" class="selected-message"></p><span class="message-end">ขอให้คำอธิษฐานนี้เป็นจริงนะ ♡</span></div>
+  </dialog>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="christmas.js?v=wish-tree-1"></script>
+</body>
+</html>
