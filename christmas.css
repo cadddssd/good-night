@@ -15,10 +15,10 @@ body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 80%,#24
 .tree-lights{position:absolute;z-index:4;inset:87px 8% 50px;background:repeating-linear-gradient(155deg,transparent 0 36px,#f8d78b 37px,#f8d78b 39px,transparent 40px 61px);clip-path:polygon(50% 0,100% 100%,0 100%);opacity:.85;filter:drop-shadow(0 0 4px #ffdf8a)}
 .tree-lights:after{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#fff3c9 0 2px,transparent 3px);background-size:37px 41px;filter:drop-shadow(0 0 6px #ffcf68);animation:lightGlow 2.4s ease-in-out infinite alternate}
 @keyframes lightGlow{to{opacity:.45}}
-.ornaments{position:absolute;z-index:5;inset:78px 7% 52px;clip-path:polygon(50% 0,100% 100%,0 100%)}
-.ornament{position:absolute;display:grid;place-items:center;width:29px;height:29px;border:1px solid #fff5e2c9;border-radius:50%;padding:0;color:#fff8e9;font-size:13px;cursor:pointer;box-shadow:0 3px 8px #061b1a99,0 0 12px #ffdb8766,inset 0 2px 5px #ffffff88;transition:transform .25s,filter .25s}
+.ornaments{position:absolute;z-index:5;inset:78px 7% 52px;clip-path:none;pointer-events:none}
+.ornament{position:absolute;display:grid;place-items:center;width:29px;height:29px;border:1px solid #fff5e2c9;border-radius:50%;padding:0;color:#fff8e9;font-size:13px;cursor:pointer;pointer-events:auto;box-shadow:0 3px 8px #061b1a99,0 0 12px #ffdb8766,inset 0 2px 5px #ffffff88;transition:transform .25s,filter .25s;animation:ornamentFloat 3.6s ease-in-out infinite alternate}
 .ornament:before{content:"";position:absolute;top:-5px;width:5px;height:5px;border-radius:2px 2px 0 0;background:#f4dba2}
-.ornament:hover{transform:scale(1.25) translateY(-2px);filter:brightness(1.15)}
+@keyframes ornamentFloat{to{filter:brightness(1.12);box-shadow:0 3px 8px #061b1a99,0 0 17px #ffdb8799,inset 0 2px 5px #ffffff88}}\n.ornament:hover{transform:scale(1.25) translateY(-2px);filter:brightness(1.2)}
 .ornament.pink{background:radial-gradient(circle at 32% 25%,#ffe2e1,#f19cae 48%,#a84f69)}
 .ornament.gold{background:radial-gradient(circle at 32% 25%,#fff3c8,#edc46d 48%,#a87531)}
 .ornament.lavender{background:radial-gradient(circle at 32% 25%,#f0e2ff,#b49bdc 48%,#75619c)}
