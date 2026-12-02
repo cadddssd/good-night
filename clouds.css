@@ -463,3 +463,73 @@ h1 { color: #fff0d9; text-shadow: 0 0 24px rgba(255,204,160,.22); }
   .cloud-face { top: 39px; }
   .cloud-text { font-size: .77rem; }
 }
+
+ 
+/* Cozy Christmas night accents — keep all wish text, form and Supabase behavior unchanged */
+body {
+  color: #fff8ed;
+  background:
+    radial-gradient(ellipse at 50% 0%, #385a4a 0, transparent 46%),
+    radial-gradient(ellipse at 90% 85%, #713d4b55, transparent 36%),
+    linear-gradient(150deg, #0b1729, #1b303b 58%, #2d3c39);
+}
+.cloud-sky { z-index: 0; }
+.cloud-moon {
+  background: #fff0c9;
+  box-shadow: 0 0 34px #ffe7b477, 0 0 90px #dcae6730;
+}
+#cloudStars i { background: #ffe9b9; box-shadow: 0 0 9px #ffdfa0; }
+.cloud-page { position: relative; z-index: 1; }
+.kicker { color: #e4c58f; }
+h1 { color: #fff0d5; text-shadow: 0 0 22px #e8c17a44; }
+.lead { color: #e6e1d4; }
+.compose {
+  border-color: #e8ca9166;
+  background: linear-gradient(145deg, #243c3be8, #3c303be8);
+  box-shadow: 0 18px 60px #050b1880, inset 0 1px #fff5df25;
+}
+.compose h2, .wall-head h2 { color: #f5dba9; }
+.compose label { color: #f5ead9; }
+.compose small, .wall-head span, footer { color: #d8d6c9; }
+.compose input, .compose textarea {
+  border-color: #e8d1a055;
+  color: #fff8ed;
+  background: #101e2dcc;
+}
+.compose input::placeholder, .compose textarea::placeholder { color: #c6c2b7; }
+.form-foot button {
+  color: #fff8ed;
+  background: linear-gradient(135deg, #9c5154, #526c50);
+  box-shadow: 0 5px 16px #07111c66;
+}
+#status, #empty { color: #e4d9c6; }
+.cloud-item {
+  filter: drop-shadow(0 13px 15px rgba(5, 12, 22, .35));
+}
+.cloud-item:nth-child(4n+1) { --cloud: #f2e5cf; }
+.cloud-item:nth-child(4n+2) { --cloud: #f0dce0; }
+.cloud-item:nth-child(4n+3) { --cloud: #dce9dc; }
+.cloud-item:nth-child(4n) { --cloud: #e5def0; }
+.cloud-item::before {
+  border-color: #fff8e6aa;
+  box-shadow: inset 0 -9px 16px rgba(104, 70, 62, .08), inset 0 5px 10px rgba(255,255,255,.86);
+}
+.cloud-author { color: #596052; }
+footer { border-top-color: #e8d4b433; }
+footer a { color: #f2d7a0; }
+body::after {
+  content: "🎄  ✦  🎀  ✦  🎄";
+  position: fixed;
+  z-index: 0;
+  top: 13px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 17px;
+  letter-spacing: .45em;
+  opacity: .58;
+  pointer-events: none;
+  white-space: nowrap;
+}
+@media (max-width: 560px) {
+  body::after { top: 6px; letter-spacing: .18em; }
+}
