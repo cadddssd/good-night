@@ -1209,3 +1209,39 @@ h1 { text-shadow: none; }
   box-shadow: 0 7px 20px rgba(2,8,18,.18);
 }
 .night-feature-links a:hover { box-shadow: 0 9px 24px rgba(2,8,18,.25); }
+
+
+/* Christmas Wish Tree homepage entry */
+.christmas-guestbook-link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  min-width: 0;
+  min-height: 68px;
+  margin: 0;
+  padding: 11px 13px;
+  color: #fff4e8;
+  text-align: left;
+  text-decoration: none;
+  border: 1px solid rgba(225,198,145,.28);
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(35,57,53,.9), rgba(69,52,58,.9));
+  box-shadow: 0 7px 20px rgba(2,8,18,.18);
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+.christmas-guestbook-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 9px 24px rgba(2,8,18,.25);
+}
+.christmas-guestbook-link > span:first-child { flex: 0 0 auto; font-size: 1.4rem; }
+.christmas-guestbook-link > span:nth-child(2) { display: grid; gap: 2px; flex: 1; min-width: 0; }
+.christmas-guestbook-link strong { color: #ffedca; font-size: .72rem; white-space: nowrap; }
+.christmas-guestbook-link small { color: #e6d9c5; font-size: .62rem; line-height: 1.4; }
+.christmas-guestbook-link > span:last-child { flex: 0 0 auto; color: #f9dfb7; }
+@media (max-width: 600px) {
+  .christmas-guestbook-link { padding: 10px 9px; gap: 6px; border-radius: 15px; }
+  .christmas-guestbook-link > span:first-child { font-size: 1.2rem; }
+  .christmas-guestbook-link strong { font-size: clamp(.57rem, 2.35vw, .68rem); letter-spacing: -.04em; }
+  .christmas-guestbook-link small { font-size: .56rem; }
+}
